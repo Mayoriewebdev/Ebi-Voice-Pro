@@ -44,7 +44,7 @@ function App() {
   useEffect(() => {
     const loadMp3Voices = async () => {
       try {
-        const response = await fetch("http://127.0.0.1:8000/voices");
+        const response = await fetch("https://ebi-voice-pro.onrender.com/voices");
 
         if (!response.ok) {
           throw new Error("Could not load AI voices.");
